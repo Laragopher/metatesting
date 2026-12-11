@@ -101,6 +101,9 @@ The PHP package had bugs in the pipeline helper, the form request helper, the au
 - [#19](https://github.com/Laragear/MetaTesting/pull/19) array abilities in authorization messages.
 - [#20](https://github.com/Laragear/MetaTesting/pull/20) scheduler assertions.
 - [#21](https://github.com/Laragear/MetaTesting/pull/21) failure message wording.
+- [#22](https://github.com/Laragear/MetaTesting/pull/22) unregistered command in `assertHasCommandParameters`.
+- [#23](https://github.com/Laragear/MetaTesting/pull/23) stale builder mock.
+- [#24](https://github.com/Laragear/MetaTesting/pull/24) README fixes.
 
 ## License
 
