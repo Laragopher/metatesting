@@ -94,7 +94,13 @@ These have no Laravel Go counterpart, so there is nothing to port:
 
 ### Fixed bugs
 
-The PHP package has bugs in the pipeline helper (`Str::after` where `Str::before` is meant), in `assertAllowed` of the form request helper, and typos in failure messages. They sit in features that are not ported, so there is nothing to fix in Go. PR: not opened.
+The PHP package had bugs in the pipeline helper, the form request helper, the authorization and scheduler helpers, and some failure messages. They sit in features that are not ported, so there is nothing to fix in Go. Upstream fixes (Laragear/MetaTesting, 4.x):
+
+- [#17](https://github.com/Laragear/MetaTesting/pull/17) pipes with arguments.
+- [#18](https://github.com/Laragear/MetaTesting/pull/18) form request `assertAllowed`/`assertDenied`.
+- [#19](https://github.com/Laragear/MetaTesting/pull/19) array abilities in authorization messages.
+- [#20](https://github.com/Laragear/MetaTesting/pull/20) scheduler assertions.
+- [#21](https://github.com/Laragear/MetaTesting/pull/21) failure message wording.
 
 ## License
 
