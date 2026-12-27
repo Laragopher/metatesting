@@ -17,7 +17,7 @@ err := metatesting.Start(t, map[string]string{"RUT_BLACKLIST_DUMMIES": "maybe"},
 ## Requirements
 
 * Go 1.27 or later
-* Laravel Go (`go.laravel.com`) v0.3.0
+* Laravel Go (`go.laravel.com`) v0.7.0
 
 ## Installation
 
@@ -90,7 +90,7 @@ These have no Laravel Go counterpart, so there is nothing to port:
 * `assertRouteByAction`: handlers are functions, not action strings.
 * `assertGateHasAbility`, `assertGateHasPolicy`: abilities are plain functions, there is no gate registry.
 * `assertHasMacro`: there is no `Macroable`.
-* `pipeline()->assertPipes/assertVia/isolatePipe`: Laravel Go v0.3.0 has no pipeline; the middleware chain is a `web.Stack`.
+* `pipeline()->assertPipes/assertVia/isolatePipe`: Laravel Go v0.7.0 has no pipeline; the middleware chain is a `web.Stack`.
 
 ### Fixed bugs
 
